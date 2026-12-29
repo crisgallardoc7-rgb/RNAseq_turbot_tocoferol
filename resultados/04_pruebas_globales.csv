@@ -1,0 +1,8 @@
+"prueba","mediana_control","mediana_tocoferol","estadistico","R2","p"
+"Wilcoxon ASV_observadas",68,76,12,NA,1
+"Wilcoxon Shannon",1.29521767126895,1.06387787965484,17,NA,0.420634920634921
+"Wilcoxon Simpson",0.517470748636915,0.315824155082084,17,NA,0.420634920634921
+"PERMANOVA dieta, Bray_Curtis",NA,NA,0.219974481221088,0.0279626764251265,0.666666666666667
+"Dispersión por dieta, Bray_Curtis",NA,NA,6.15348582208672e-05,NA,0.9928
+"PERMANOVA dieta, Aitchison",NA,NA,1.25841613759379,0.131662070968094,0.15
+"Dispersión por dieta, Aitchison",NA,NA,0.0696766429351814,NA,0.7895
